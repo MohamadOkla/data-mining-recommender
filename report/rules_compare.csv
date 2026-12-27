@@ -1,0 +1,3 @@
+algorithm,itemsets,rules,after_pruning,seconds
+Apriori,763,489,489,0.82
+FP-Growth,763,489,489,1.37

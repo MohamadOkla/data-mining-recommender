@@ -1,0 +1,8 @@
+step,rows,removed
+Raw data,541909,0
+Remove duplicates,536641,5268
+Remove cancelled invoices (C),527390,9251
+Remove returns (Quantity <= 0),526054,1336
+Remove UnitPrice <= 0,524878,1176
+Remove missing Description,524878,0
+Remove non-product codes,522504,2374

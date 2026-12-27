@@ -1,0 +1,5 @@
+data,algorithm,k,silhouette,seconds,agreement_ARI
+customers,KMeans,4,0.316,0.38,0.529
+customers,Hierarchical,4,0.252,0.56,0.529
+products,KMeans,4,0.332,0.28,0.534
+products,Hierarchical,4,0.28,0.51,0.534
